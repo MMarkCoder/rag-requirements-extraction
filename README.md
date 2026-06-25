@@ -48,7 +48,7 @@ This project addresses that gap by making LLM-assisted requirements extraction:
 ### End-to-end workflow
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#ffffff', 'primaryBorderColor': '#000000', 'primaryTextColor': '#000000', 'lineColor': '#000000', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'mainBkg': '#ffffff', 'clusterBkg': '#ffffff', 'clusterBorder': '#000000', 'edgeLabelBackground': '#ffffff', 'textColor': '#000000' }}}%%
+
 flowchart TD
     A["Start"] --> B["Load Documents (PDF)"]
     B --> C["Preprocessing<br/>(OCR, Parsing, Chunking, Tables/Lists)"]
@@ -62,7 +62,7 @@ flowchart TD
 ### Component architecture
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#ffffff', 'primaryBorderColor': '#000000', 'primaryTextColor': '#000000', 'lineColor': '#000000', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'mainBkg': '#ffffff', 'clusterBkg': '#ffffff', 'clusterBorder': '#000000', 'edgeLabelBackground': '#ffffff', 'textColor': '#000000' }}}%%
+
 classDiagram
   class DocumentLoader {
     +load_pdf(path)
